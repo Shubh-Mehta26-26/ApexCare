@@ -1,36 +1,118 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ApexCare — Hospital Management System
 
-## Getting Started
+A full-stack, enterprise-grade **Hospital Management System** built with **Next.js 16 (App Router)**, **React 19**, **TypeScript**, and **Tailwind CSS**.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🏥 Modules & Key Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 1. Patient Registration & Records
+- Register patients with comprehensive demographics: Full Name, Age, Gender, Blood Group, Phone, Email, Address.
+- Emergency contact details (Name, Relationship, Phone number).
+- Clinical history & known allergies tracking (e.g. *Penicillin, Aspirin, Latex*).
+- Insurance provider & policy number integration.
+- Generates unique Patient IDs (`PAT-1001`, `PAT-1002`, ...).
+- **Patient 360 Medical Record Drawer**: Unified view connecting patient personal details with their scheduled appointments, issued prescriptions, and billing invoices.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 2. Doctor Appointment Scheduling
+- Doctors catalog with departmental mapping (*Cardiology, Neurology, Pediatrics, Orthopedics, General Medicine*), consultation fees, room/chamber, and experience.
+- Interactive booking scheduler with date and time-slot selectors.
+- **Slot Conflict Detection**: Automatically intercepts and blocks double-booking attempts for the same doctor at the same date and time.
+- Lifecycle Status Progression: `Scheduled` ➔ `Confirmed` ➔ `In-Progress` ➔ `Completed` / `Cancelled`.
+- Direct shortcut to launch prescription writing for in-progress or completed appointments.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 3. Prescription Management (Rx)
+- Electronic prescription authoring directly linked to patient visits and appointments.
+- Diagnosis & symptoms recorder.
+- Itemized medication scheduler with Drug Name, Strength/Dosage (e.g. `500mg`), Regimen/Frequency (e.g. `1-0-1 After Food`), Duration, and instructions.
+- Diagnostic lab tests recommendations (e.g. *CBC, ECG, MRI, Lipid Profile*).
+- Dietary and lifestyle guidance.
+- **Printable Clinical Prescription Pad**: Formatted hospital letterhead with doctor's registration number, patient age/gender, Rx emblem, medication schedule table, digital signature stamp, and one-click print feature.
 
-## Learn More
+### 4. Centralized Billing & Invoicing
+- Itemized invoices for consultations, pharmacy medications, laboratory diagnostics, procedures, and room charges.
+- Configurable discount percentage and tax calculation.
+- Payment Status: `Paid`, `Pending`.
+- Payment Methods: `Credit Card`, `Debit Card`, `Cash`, `Health Insurance`, `UPI / Online`.
+- Payment collection modal with instant receipt generation and confetti confirmation.
+- **Printable Official Hospital Invoice & Tax Receipt**: Professional statement itemizing line items, taxes, discounts, amount paid, and outstanding balance.
 
-To learn more about Next.js, take a look at the following resources:
+### 5. Clinical Reports & Operations Analytics
+- Real-time KPIs: Registered Patients, Daily Appointments, Completed Consultations, Settled Revenue vs Pending Balances.
+- Department appointment distribution and specialist workload ratio.
+- Revenue stream breakdown (Consultation, Lab Tests, Pharmacy, Procedures).
+- Patient blood group demographics inventory (`O+`, `A+`, `B+`, `AB+`, etc.).
+- **CSV Data Export**: Download full clinical and financial metrics to a `.csv` spreadsheet with one click.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### 6. Relational Database Architecture
+- Relational entities with primary keys and foreign keys:
+  - `Department` (1:N) ➔ `Doctor`
+  - `Doctor` (1:N) ➔ `Appointment`
+  - `Patient` (1:N) ➔ `Appointment`
+  - `Appointment` (1:1) ➔ `Prescription`
+  - `Patient` (1:N) ➔ `Bill`
+  - `Appointment` (1:1) ➔ `Bill`
+- Interactive **Database Schema Viewer** modal in the UI displaying all table structures, foreign keys, cardinality, and live record counts.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 7. Role-Based Authentication & Access Control (RBAC)
+- Fast one-click Role Switcher in the top header:
+  - **Admin** (`Dr. Sarah Jenkins`): Full access to dashboard, patients, appointments, billing, and reports.
+  - **Doctor** (`Dr. Robert Chen`): View assigned appointments, author prescriptions, examine patient 360 histories.
+  - **Receptionist** (`Emily Watson`): Patient registration, appointment scheduling, billing invoices.
+  - **Patient** (`Johnathan Doe`): View appointments, prescriptions, and invoices.
 
-## Deploy on Vercel
+### 8. Real-Time Appointment Notifications
+- Live Notification Bell with unread counter badge.
+- Slide-over notification panel with timestamped feeds.
+- Toast notifications that appear dynamically when appointments are booked, statuses update, prescriptions are generated, or invoices are settled.
+- **"Simulate Real-Time Booking"** button in the header to demonstrate live incoming notification events on demand.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🚀 Running the Project
+
+### Prerequisites
+- Node.js 18+ (tested with v22)
+- npm or yarn
+
+### Quick Start
+1. Navigate to the project directory:
+   ```bash
+   cd hospital-management-system
+   ```
+
+2. Install dependencies (if needed):
+   ```bash
+   npm install
+   ```
+
+3. Start the dev server on port 3001:
+   ```bash
+   npx next dev -p 3001
+   ```
+
+4. Open your web browser at:
+   **http://localhost:3001**
+
+---
+
+## 🔌 API Endpoints Reference
+
+| Method | Endpoint | Description |
+|---|---|---|
+| `GET` | `/api/patients` | Retrieve list of patients (supports `?q=`) |
+| `POST` | `/api/patients` | Register a new patient (generates `PAT-XXXX`) |
+| `GET` | `/api/patients/:id` | Fetch patient with relational appointments, prescriptions & bills |
+| `GET` | `/api/doctors` | List doctors and clinical departments |
+| `GET` | `/api/appointments` | List appointments (supports `?doctorId=`, `?patientId=`, `?date=`) |
+| `POST` | `/api/appointments` | Book appointment (with slot conflict detection) |
+| `PATCH`| `/api/appointments/:id`| Update appointment status (`Confirmed`, `In-Progress`, `Completed`, `Cancelled`) |
+| `GET` | `/api/prescriptions` | List prescriptions (supports `?patientId=`) |
+| `POST` | `/api/prescriptions` | Issue new electronic prescription |
+| `GET` | `/api/billing` | List billing invoices (supports `?patientId=`) |
+| `POST` | `/api/billing` | Generate a new itemized invoice |
+| `PATCH`| `/api/billing/:id` | Record payment settlement |
+| `GET` | `/api/notifications` | List real-time clinical notifications |
+| `PATCH`| `/api/notifications` | Mark notifications as read |
+| `GET` | `/api/reports` | Get hospital KPI stats, department breakdowns, and revenue |
+| `POST` | `/api/reset` | Restore clinical database to initial seed data |
