@@ -492,7 +492,7 @@ export default function PatientsView({
                   <input
                     type="text"
                     required
-                    placeholder="e.g. Johnathan Smith"
+                    placeholder="e.g. Aarav Patel"
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     className="w-full px-3 py-2 text-xs rounded-xl border border-gray-300 text-gray-900"
@@ -557,7 +557,7 @@ export default function PatientsView({
                   <input
                     type="tel"
                     required
-                    placeholder="+1 (555) 000-0000"
+                    placeholder="+91 98765 00000"
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     className="w-full px-3 py-2 text-xs rounded-xl border border-gray-300 text-gray-900"

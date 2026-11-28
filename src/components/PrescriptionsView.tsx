@@ -248,9 +248,9 @@ export default function PrescriptionsView({
                     <span className="text-xl font-black text-blue-900">ApexCare Regional Hospital</span>
                   </div>
                   <p className="text-[11px] text-gray-500 mt-0.5">
-                    Multi-Specialty Clinical Center • 100 Hospital Way, Medical District
+                    Multi-Specialty Clinical Center • Medical Enclave, New Delhi
                   </p>
-                  <p className="text-[10px] text-gray-400">Emergency 24x7 Hotline: (555) 911-0000</p>
+                  <p className="text-[10px] text-gray-400">Emergency 24x7 Helpline: 1800-11-9900</p>
                 </div>
 
                 <div className="text-right">
@@ -347,7 +347,7 @@ export default function PrescriptionsView({
                     Dr. Signed Electronic
                   </div>
                   <span className="text-[11px] font-bold text-gray-800 block mt-1">{viewingRx.doctorName}</span>
-                  <span className="text-[10px] text-gray-400">Reg No: MED-US-88412</span>
+                  <span className="text-[10px] text-gray-400">Reg No: MCI/DMC-88412</span>
                 </div>
               </div>
             </div>

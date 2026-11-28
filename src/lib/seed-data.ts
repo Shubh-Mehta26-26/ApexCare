@@ -12,30 +12,30 @@ import {
 export const INITIAL_USERS: User[] = [
   {
     id: 'usr-1',
-    name: 'Dr. Sarah Jenkins (Admin)',
+    name: 'Dr. Sunita Kulkarni (Admin)',
     email: 'admin@apexhealth.org',
     role: 'admin',
     avatar: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=200&q=80'
   },
   {
     id: 'usr-2',
-    name: 'Dr. Robert Chen',
-    email: 'dr.chen@apexhealth.org',
+    name: 'Dr. Rajesh Varma',
+    email: 'dr.varma@apexhealth.org',
     role: 'doctor',
     doctorId: 'DOC-201',
     avatar: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=200&q=80'
   },
   {
     id: 'usr-3',
-    name: 'Emily Watson (Receptionist)',
+    name: 'Priya Sharma (Receptionist)',
     email: 'reception@apexhealth.org',
     role: 'receptionist',
     avatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80'
   },
   {
     id: 'usr-4',
-    name: 'Johnathan Doe (Patient)',
-    email: 'john.doe@example.com',
+    name: 'Aarav Patel (Patient)',
+    email: 'aarav.patel@example.com',
     role: 'patient',
     patientId: 'PAT-1001',
     avatar: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=200&q=80'
@@ -83,180 +83,180 @@ export const INITIAL_DEPARTMENTS: Department[] = [
 export const INITIAL_DOCTORS: Doctor[] = [
   {
     id: 'DOC-201',
-    name: 'Dr. Robert Chen',
-    specialization: 'Senior Cardiologist',
+    name: 'Dr. Rajesh Varma',
+    specialization: 'Senior Interventional Cardiologist',
     departmentId: 'DEP-1',
-    qualification: 'MD, FACC (Harvard Medical)',
+    qualification: 'MBBS, MD, DM Cardiology (AIIMS New Delhi)',
     experienceYears: 16,
     consultationFee: 150,
     roomNumber: 'OPD-302',
     availableDays: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
     availableHours: '09:00 AM - 02:00 PM',
     avatar: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=200&q=80',
-    phone: '+1 (555) 301-4422',
-    email: 'dr.chen@apexhealth.org'
+    phone: '+91 98201 44220',
+    email: 'dr.varma@apexhealth.org'
   },
   {
     id: 'DOC-202',
     name: 'Dr. Maya Patel',
     specialization: 'Neurosurgeon & Specialist',
     departmentId: 'DEP-2',
-    qualification: 'MS, MCh (Johns Hopkins)',
+    qualification: 'MBBS, MS, MCh Neurosurgery (NIMHANS)',
     experienceYears: 14,
     consultationFee: 180,
     roomNumber: 'OPD-405',
     availableDays: ['Monday', 'Wednesday', 'Friday'],
     availableHours: '10:00 AM - 03:00 PM',
     avatar: 'https://images.unsplash.com/photo-1594824813590-48245582f074?auto=format&fit=crop&w=200&q=80',
-    phone: '+1 (555) 301-8841',
+    phone: '+91 98201 88410',
     email: 'dr.patel@apexhealth.org'
   },
   {
     id: 'DOC-203',
-    name: 'Dr. James Wilson',
+    name: 'Dr. Vikram Malhotra',
     specialization: 'Lead Pediatrician',
     departmentId: 'DEP-3',
-    qualification: 'MD Pediatrics, DCH (Oxford)',
+    qualification: 'MBBS, MD Pediatrics, DCH (CMC Vellore)',
     experienceYears: 11,
     consultationFee: 120,
     roomNumber: 'OPD-108',
     availableDays: ['Tuesday', 'Thursday', 'Saturday'],
     availableHours: '08:30 AM - 01:30 PM',
     avatar: 'https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=200&q=80',
-    phone: '+1 (555) 301-7729',
-    email: 'dr.wilson@apexhealth.org'
+    phone: '+91 98201 77290',
+    email: 'dr.malhotra@apexhealth.org'
   },
   {
     id: 'DOC-204',
-    name: 'Dr. Lisa Ray',
-    specialization: 'Orthopedic Surgeon',
+    name: 'Dr. Meera Nambiar',
+    specialization: 'Orthopedic & Spine Surgeon',
     departmentId: 'DEP-4',
-    qualification: 'MS Ortho, FRCS (Stanford)',
+    qualification: 'MBBS, MS Ortho, DNB (PGIMER Chandigarh)',
     experienceYears: 12,
     consultationFee: 140,
     roomNumber: 'OPD-215',
     availableDays: ['Monday', 'Tuesday', 'Thursday', 'Friday'],
     availableHours: '01:00 PM - 06:00 PM',
     avatar: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=200&q=80',
-    phone: '+1 (555) 301-9954',
-    email: 'dr.ray@apexhealth.org'
+    phone: '+91 98201 99540',
+    email: 'dr.nambiar@apexhealth.org'
   },
   {
     id: 'DOC-205',
-    name: 'Dr. Anthony Edwards',
-    specialization: 'Internal Medicine Physician',
+    name: 'Dr. Amit Joshi',
+    specialization: 'Internal Medicine Consultant',
     departmentId: 'DEP-5',
-    qualification: 'MBBS, MD Internal Med',
+    qualification: 'MBBS, MD General Medicine (KEM Hospital Mumbai)',
     experienceYears: 9,
     consultationFee: 100,
     roomNumber: 'OPD-102',
     availableDays: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
     availableHours: '09:00 AM - 05:00 PM',
     avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80',
-    phone: '+1 (555) 301-1200',
-    email: 'dr.edwards@apexhealth.org'
+    phone: '+91 98201 12000',
+    email: 'dr.joshi@apexhealth.org'
   }
 ];
 
 export const INITIAL_PATIENTS: Patient[] = [
   {
     id: 'PAT-1001',
-    name: 'Johnathan Doe',
+    name: 'Aarav Patel',
     age: 42,
     gender: 'Male',
     bloodGroup: 'O+',
-    phone: '+1 (555) 234-8765',
-    email: 'john.doe@example.com',
-    address: '742 Evergreen Terrace, Springfield, OR',
+    phone: '+91 98765 43210',
+    email: 'aarav.patel@example.com',
+    address: 'Flat 402, Shanti Heights, 100 Feet Road, Indiranagar, Bengaluru',
     emergencyContact: {
-      name: 'Mary Doe',
+      name: 'Neha Patel',
       relationship: 'Spouse',
-      phone: '+1 (555) 234-8766'
+      phone: '+91 98765 43211'
     },
     medicalHistory: ['Hypertension', 'Mild Asthma'],
     allergies: ['Penicillin', 'Sulfa Drugs'],
-    insuranceProvider: 'BlueShield Medicare Plus',
-    insurancePolicyNumber: 'BSM-9923841',
+    insuranceProvider: 'Star Health Comprehensive Shield',
+    insurancePolicyNumber: 'STAR-IND-992384',
     registeredAt: '2026-08-10T10:00:00Z'
   },
   {
     id: 'PAT-1002',
-    name: 'Eleanor Vance',
+    name: 'Ananya Iyer',
     age: 34,
     gender: 'Female',
     bloodGroup: 'A+',
-    phone: '+1 (555) 876-1234',
-    email: 'eleanor.v@network.com',
-    address: '124 Lakeview Ave, Austin, TX',
+    phone: '+91 98450 12345',
+    email: 'ananya.iyer@network.in',
+    address: 'Plot 18, 4th Avenue, Anna Nagar West, Chennai',
     emergencyContact: {
-      name: 'Thomas Vance',
+      name: 'Karthik Iyer',
       relationship: 'Brother',
-      phone: '+1 (555) 876-1235'
+      phone: '+91 98450 12346'
     },
     medicalHistory: ['Migraine with Aura'],
     allergies: ['None Reported'],
-    insuranceProvider: 'Aetna Global Health',
-    insurancePolicyNumber: 'AET-4439120',
+    insuranceProvider: 'HDFC ERGO Optima Secure',
+    insurancePolicyNumber: 'HDFC-MED-443912',
     registeredAt: '2026-09-02T14:30:00Z'
   },
   {
     id: 'PAT-1003',
-    name: 'Samuel K. Jackson',
+    name: 'Suresh Kumar',
     age: 58,
     gender: 'Male',
     bloodGroup: 'B+',
-    phone: '+1 (555) 345-9876',
-    email: 'sam.jackson@workplace.org',
-    address: '89 Willow Creek Lane, Seattle, WA',
+    phone: '+91 98110 34567',
+    email: 'suresh.kumar@workplace.co.in',
+    address: '89, Sector 14, Shanti Niketan, New Delhi',
     emergencyContact: {
-      name: 'Angela Jackson',
+      name: 'Sunita Kumar',
       relationship: 'Wife',
-      phone: '+1 (555) 345-9877'
+      phone: '+91 98110 34568'
     },
-    medicalHistory: ['Type 2 Diabetes', 'Coronary Artery Stent (2023)'],
+    medicalHistory: ['Type 2 Diabetes', 'Coronary Stent Implant (2023)'],
     allergies: ['Aspirin'],
-    insuranceProvider: 'United Healthcare Premium',
-    insurancePolicyNumber: 'UHC-1008234',
+    insuranceProvider: 'Care Health Super Mediclaim',
+    insurancePolicyNumber: 'CARE-MED-100823',
     registeredAt: '2026-09-18T11:15:00Z'
   },
   {
     id: 'PAT-1004',
-    name: 'Priya Nair',
+    name: 'Pooja Nair',
     age: 27,
     gender: 'Female',
     bloodGroup: 'AB-',
-    phone: '+1 (555) 456-1122',
-    email: 'priya.nair@techhub.io',
-    address: '305 Silicon Loop, San Jose, CA',
+    phone: '+91 98950 45678',
+    email: 'pooja.nair@techhub.in',
+    address: '305, Coconut Grove, Marine Drive, Kochi',
     emergencyContact: {
       name: 'Rohan Nair',
       relationship: 'Father',
-      phone: '+1 (555) 456-1123'
+      phone: '+91 98950 45679'
     },
     medicalHistory: ['Knee Ligament Strain'],
     allergies: ['Latex'],
-    insuranceProvider: 'Cigna HealthGuard',
-    insurancePolicyNumber: 'CIG-8830192',
+    insuranceProvider: 'Niva Bupa Health Companion',
+    insurancePolicyNumber: 'NIVA-MED-883019',
     registeredAt: '2026-10-05T09:45:00Z'
   },
   {
     id: 'PAT-1005',
-    name: 'David Miller',
+    name: 'Ramesh Chandran',
     age: 65,
     gender: 'Male',
     bloodGroup: 'O-',
-    phone: '+1 (555) 567-3344',
-    email: 'david.miller@valley.com',
-    address: '422 Pine Street, Denver, CO',
+    phone: '+91 98490 56789',
+    email: 'ramesh.chandran@heritage.org',
+    address: '12-4/A, Road No. 3, Banjara Hills, Hyderabad',
     emergencyContact: {
-      name: 'Karen Miller',
+      name: 'Shweta Chandran',
       relationship: 'Daughter',
-      phone: '+1 (555) 567-3345'
+      phone: '+91 98490 56790'
     },
     medicalHistory: ['Osteoarthritis', 'Acid Reflux'],
     allergies: ['Ibuprofen'],
-    insuranceProvider: 'Medicare Part B',
-    insurancePolicyNumber: 'MED-7712390',
+    insuranceProvider: 'New India Assurance Senior Citizen Health',
+    insurancePolicyNumber: 'NIA-MED-771239',
     registeredAt: '2026-10-20T16:20:00Z'
   }
 ];
@@ -265,21 +265,21 @@ export const INITIAL_APPOINTMENTS: Appointment[] = [
   {
     id: 'APT-5001',
     patientId: 'PAT-1001',
-    patientName: 'Johnathan Doe',
+    patientName: 'Aarav Patel',
     doctorId: 'DOC-201',
-    doctorName: 'Dr. Robert Chen',
+    doctorName: 'Dr. Rajesh Varma',
     departmentName: 'Cardiology',
     date: '2026-11-28', // Today!
     timeSlot: '10:00 AM',
     reason: 'Routine quarterly cardiac evaluation and ECG review',
     status: 'In-Progress',
-    notes: 'Patient reports occasional shortness of breath on exertion.',
+    notes: 'Patient reports occasional shortness of breath on climbing stairs.',
     createdAt: '2026-11-20T08:00:00Z'
   },
   {
     id: 'APT-5002',
     patientId: 'PAT-1002',
-    patientName: 'Eleanor Vance',
+    patientName: 'Ananya Iyer',
     doctorId: 'DOC-202',
     doctorName: 'Dr. Maya Patel',
     departmentName: 'Neurology',
@@ -293,43 +293,43 @@ export const INITIAL_APPOINTMENTS: Appointment[] = [
   {
     id: 'APT-5003',
     patientId: 'PAT-1003',
-    patientName: 'Samuel K. Jackson',
+    patientName: 'Suresh Kumar',
     doctorId: 'DOC-201',
-    doctorName: 'Dr. Robert Chen',
+    doctorName: 'Dr. Rajesh Varma',
     departmentName: 'Cardiology',
     date: '2026-11-28', // Today!
     timeSlot: '01:00 PM',
     reason: 'Post-stent 3-year angiogram consultation & lipid profile review',
     status: 'Scheduled',
-    notes: 'Recent fasting blood sugar elevated.',
+    notes: 'Recent fasting blood sugar slightly elevated.',
     createdAt: '2026-11-24T14:00:00Z'
   },
   {
     id: 'APT-5004',
     patientId: 'PAT-1004',
-    patientName: 'Priya Nair',
+    patientName: 'Pooja Nair',
     doctorId: 'DOC-204',
-    doctorName: 'Dr. Lisa Ray',
+    doctorName: 'Dr. Meera Nambiar',
     departmentName: 'Orthopedics',
     date: '2026-12-02',
     timeSlot: '02:30 PM',
-    reason: 'Left knee MRI review and physical therapy planning',
+    reason: 'Left knee MRI review and physiotherapy rehabilitation planning',
     status: 'Scheduled',
-    notes: 'Check for meniscal tear signs.',
+    notes: 'Check for signs of meniscal strain.',
     createdAt: '2026-11-25T11:20:00Z'
   },
   {
     id: 'APT-5005',
     patientId: 'PAT-1005',
-    patientName: 'David Miller',
+    patientName: 'Ramesh Chandran',
     doctorId: 'DOC-205',
-    doctorName: 'Dr. Anthony Edwards',
+    doctorName: 'Dr. Amit Joshi',
     departmentName: 'General Medicine',
     date: '2026-11-15',
     timeSlot: '09:30 AM',
     reason: 'Annual full geriatric health assessment & blood pressure check',
     status: 'Completed',
-    notes: 'Routine labs normal. Continued joint supplements.',
+    notes: 'Routine labs normal. Continue joint supplement regimen.',
     createdAt: '2026-11-01T09:00:00Z'
   }
 ];
@@ -339,13 +339,13 @@ export const INITIAL_PRESCRIPTIONS: Prescription[] = [
     id: 'RX-8001',
     appointmentId: 'APT-5005',
     patientId: 'PAT-1005',
-    patientName: 'David Miller',
+    patientName: 'Ramesh Chandran',
     patientAge: 65,
     patientGender: 'Male',
     doctorId: 'DOC-205',
-    doctorName: 'Dr. Anthony Edwards',
-    doctorSpecialization: 'Internal Medicine Physician',
-    doctorQualification: 'MBBS, MD Internal Med',
+    doctorName: 'Dr. Amit Joshi',
+    doctorSpecialization: 'Internal Medicine Consultant',
+    doctorQualification: 'MBBS, MD General Medicine (KEM Hospital Mumbai)',
     diagnosis: 'Mild Osteoarthritis of knees & Grade-1 Essential Hypertension',
     symptoms: ['Bilateral knee morning stiffness', 'Fatigue on long walks'],
     medicines: [
@@ -363,7 +363,7 @@ export const INITIAL_PRESCRIPTIONS: Prescription[] = [
         dosage: '750mg',
         frequency: '0-1-0 (Lunch time)',
         duration: '60 Days',
-        instructions: 'Take with plenty of water'
+        instructions: 'Take with warm water'
       },
       {
         id: 'med-3',
@@ -374,8 +374,8 @@ export const INITIAL_PRESCRIPTIONS: Prescription[] = [
         instructions: 'Do not crush or chew'
       }
     ],
-    labTestsRecommended: ['Complete Blood Count (CBC)', 'Serum Creatinine', 'Knee AP/Lateral X-Ray'],
-    generalAdvice: 'Low-impact aquatic exercises recommended. Reduce sodium intake below 2g daily. Avoid high impact stair climbing.',
+    labTestsRecommended: ['Complete Blood Count (CBC)', 'Serum Creatinine', 'Knee AP/Lateral Digital X-Ray'],
+    generalAdvice: 'Low-impact aquatic exercises or light morning walks recommended. Reduce dietary sodium intake. Avoid climbing steep stairs.',
     issuedAt: '2026-11-15T10:15:00Z'
   }
 ];
@@ -384,13 +384,13 @@ export const INITIAL_BILLS: Bill[] = [
   {
     id: 'INV-9001',
     patientId: 'PAT-1005',
-    patientName: 'David Miller',
+    patientName: 'Ramesh Chandran',
     appointmentId: 'APT-5005',
     prescriptionId: 'RX-8001',
     items: [
       {
         id: 'bi-1',
-        description: 'Specialist Consultation Fee (Dr. Anthony Edwards)',
+        description: 'Specialist Consultation Fee (Dr. Amit Joshi)',
         category: 'Consultation',
         quantity: 1,
         unitPrice: 100,
@@ -414,7 +414,7 @@ export const INITIAL_BILLS: Bill[] = [
       },
       {
         id: 'bi-4',
-        description: 'Pharmacy: Amlodipine 5mg & Pantoprazole 40mg',
+        description: 'Hospital Pharmacy: Amlodipine 5mg & Pantoprazole 40mg',
         category: 'Medication',
         quantity: 1,
         unitPrice: 45,
@@ -428,19 +428,19 @@ export const INITIAL_BILLS: Bill[] = [
     paidAmount: 302.40,
     status: 'Paid',
     paymentMethod: 'Insurance',
-    paymentReference: 'MED-7712390-CLM-01',
+    paymentReference: 'NIA-MED-771239-CLM-01',
     issuedAt: '2026-11-15T11:00:00Z',
     dueDate: '2026-11-22T00:00:00Z'
   },
   {
     id: 'INV-9002',
     patientId: 'PAT-1001',
-    patientName: 'Johnathan Doe',
+    patientName: 'Aarav Patel',
     appointmentId: 'APT-5001',
     items: [
       {
         id: 'bi-5',
-        description: 'Advanced Cardiology Consultation (Dr. Robert Chen)',
+        description: 'Advanced Cardiology Consultation (Dr. Rajesh Varma)',
         category: 'Consultation',
         quantity: 1,
         unitPrice: 150,
@@ -470,7 +470,7 @@ export const INITIAL_NOTIFICATIONS: HospitalNotification[] = [
   {
     id: 'notif-1',
     title: 'New Appointment Scheduled',
-    message: 'Johnathan Doe booked an appointment with Dr. Robert Chen (Cardiology) for 10:00 AM.',
+    message: 'Aarav Patel booked an appointment with Dr. Rajesh Varma (Cardiology) for 10:00 AM.',
     category: 'appointment',
     targetRole: 'all',
     timestamp: '2026-11-28T08:00:00Z',
@@ -480,7 +480,7 @@ export const INITIAL_NOTIFICATIONS: HospitalNotification[] = [
   {
     id: 'notif-2',
     title: 'Invoice Generated',
-    message: 'Invoice #INV-9002 generated for Johnathan Doe ($246.75) pending payment.',
+    message: 'Invoice #INV-9002 generated for Aarav Patel ($246.75) pending payment.',
     category: 'billing',
     targetRole: 'admin',
     timestamp: '2026-11-28T10:15:00Z',
@@ -490,7 +490,7 @@ export const INITIAL_NOTIFICATIONS: HospitalNotification[] = [
   {
     id: 'notif-3',
     title: 'Consultation in Progress',
-    message: 'Dr. Robert Chen has initiated the consultation for Johnathan Doe in OPD-302.',
+    message: 'Dr. Rajesh Varma has initiated the OPD consultation for Aarav Patel in OPD-302.',
     category: 'appointment',
     targetRole: 'receptionist',
     timestamp: '2026-11-28T10:05:00Z',
