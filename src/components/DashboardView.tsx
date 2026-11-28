@@ -151,10 +151,10 @@ export default function DashboardView({
         <div className="p-5 bg-white rounded-2xl border border-gray-200 shadow-xs flex items-center justify-between">
           <div>
             <span className="text-xs font-medium text-gray-500 uppercase tracking-wider">Revenue Settled</span>
-            <div className="text-2xl font-black text-gray-900 mt-1">${stats.totalRevenue.toLocaleString()}</div>
+            <div className="text-2xl font-black text-gray-900 mt-1">₹{stats.totalRevenue.toLocaleString()}</div>
             <span className="text-[11px] text-amber-600 font-semibold flex items-center gap-1 mt-0.5">
               <DollarSign className="w-3.5 h-3.5" />
-              ${stats.pendingRevenue} Pending invoices
+              ₹{stats.pendingRevenue} Pending invoices
             </span>
           </div>
           <div className="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center">
@@ -297,7 +297,7 @@ export default function DashboardView({
                     <span className="text-[11px] text-gray-500 block truncate">{doc.specialization}</span>
                   </div>
                   <div className="text-right">
-                    <span className="text-[11px] font-bold text-blue-700 block">${doc.consultationFee}</span>
+                    <span className="text-[11px] font-bold text-blue-700 block">₹{doc.consultationFee}</span>
                     <span className="text-[10px] text-gray-400 block">{doc.roomNumber}</span>
                   </div>
                 </div>

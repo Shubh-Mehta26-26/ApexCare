@@ -190,7 +190,7 @@ export default function HospitalPortal() {
     if (!res.ok || !data.success) {
       throw new Error(data.error || 'Failed to generate invoice');
     }
-    showToast(`Invoice ${data.bill.id} created ($${data.bill.totalAmount})`);
+    showToast(`Invoice ${data.bill.id} created (₹${data.bill.totalAmount})`);
     fetchAllData();
   };
 
@@ -205,7 +205,7 @@ export default function HospitalPortal() {
     if (!res.ok || !data.success) {
       throw new Error(data.error || 'Failed to record payment');
     }
-    showToast(`Payment of $${data.bill.totalAmount} collected via ${paymentMethod}!`);
+    showToast(`Payment of ₹${data.bill.totalAmount} collected via ${paymentMethod}!`);
     fetchAllData();
   };
 

@@ -444,7 +444,7 @@ export default function PatientsView({
                           <span className="text-gray-500 block text-[11px]">{b.items.length} line items</span>
                         </div>
                         <div className="text-right">
-                          <span className="font-bold text-gray-900">${b.totalAmount}</span>
+                          <span className="font-bold text-gray-900">₹{b.totalAmount}</span>
                           <span className={`block text-[10px] font-bold uppercase ${b.status === 'Paid' ? 'text-emerald-600' : 'text-amber-600'}`}>
                             {b.status}
                           </span>

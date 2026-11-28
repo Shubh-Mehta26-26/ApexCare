@@ -357,7 +357,7 @@ export default function AppointmentsView({
                 >
                   {doctors.map(d => (
                     <option key={d.id} value={d.id}>
-                      {d.name} — {d.specialization} (${d.consultationFee})
+                      {d.name} — {d.specialization} (₹{d.consultationFee})
                     </option>
                   ))}
                 </select>
@@ -365,7 +365,7 @@ export default function AppointmentsView({
                 {selectedDoctorDetails && (
                   <div className="mt-2 p-2.5 rounded-xl bg-indigo-50 border border-indigo-100 flex items-center justify-between text-[11px] text-indigo-900">
                     <span>Chamber: <strong>{selectedDoctorDetails.roomNumber}</strong></span>
-                    <span>Fee: <strong>${selectedDoctorDetails.consultationFee}</strong></span>
+                    <span>Fee: <strong>₹{selectedDoctorDetails.consultationFee}</strong></span>
                     <span>Experience: <strong>{selectedDoctorDetails.experienceYears} yrs</strong></span>
                   </div>
                 )}

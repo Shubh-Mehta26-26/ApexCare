@@ -74,8 +74,8 @@ export default function ReportsView({
   const handleExportCSV = () => {
     const headers = ['Report Category', 'Metric', 'Value'];
     const rows = [
-      ['Financial', 'Total Settled Revenue', `$${stats.totalRevenue}`],
-      ['Financial', 'Pending Invoices Amount', `$${stats.pendingRevenue}`],
+      ['Financial', 'Total Settled Revenue', `₹${stats.totalRevenue}`],
+      ['Financial', 'Pending Invoices Amount', `₹${stats.pendingRevenue}`],
       ['Clinical', 'Total Registered Patients', stats.totalPatients],
       ['Clinical', 'Total Appointments', stats.totalAppointments],
       ['Clinical', 'Completed Appointments', stats.completedAppointments],
@@ -121,7 +121,7 @@ export default function ReportsView({
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
         <div className="p-5 bg-gradient-to-br from-blue-900 to-indigo-950 text-white rounded-3xl shadow-lg space-y-2">
           <span className="text-xs font-bold text-blue-200 uppercase tracking-wider">Gross Clinical Revenue</span>
-          <div className="text-3xl font-black">${stats.totalRevenue.toLocaleString()}</div>
+          <div className="text-3xl font-black">₹{stats.totalRevenue.toLocaleString()}</div>
           <p className="text-[11px] text-blue-200/80">From completed consultations, pharmacy, and diagnostic labs.</p>
         </div>
 
@@ -179,7 +179,7 @@ export default function ReportsView({
               <DollarSign className="w-4 h-4 text-emerald-600" />
               Settled Revenue By Service Stream
             </span>
-            <span className="text-xs font-bold text-emerald-700">${stats.totalRevenue}</span>
+            <span className="text-xs font-bold text-emerald-700">₹{stats.totalRevenue}</span>
           </div>
 
           <div className="space-y-3">
@@ -189,7 +189,7 @@ export default function ReportsView({
                 <div key={cat} className="space-y-1">
                   <div className="flex items-center justify-between text-xs">
                     <span className="font-bold text-gray-800">{cat} Services</span>
-                    <span className="text-gray-900 font-bold">${amount} ({perc}%)</span>
+                    <span className="text-gray-900 font-bold">₹{amount} ({perc}%)</span>
                   </div>
                   <div className="w-full bg-gray-100 h-2 rounded-full overflow-hidden">
                     <div
@@ -248,7 +248,7 @@ export default function ReportsView({
                   </div>
                   <div className="text-right">
                     <span className="font-bold text-indigo-700">{docAppts} Appointments</span>
-                    <span className="text-[10px] text-gray-400 block">${doc.consultationFee} / session</span>
+                    <span className="text-[10px] text-gray-400 block">₹{doc.consultationFee} / session</span>
                   </div>
                 </div>
               );

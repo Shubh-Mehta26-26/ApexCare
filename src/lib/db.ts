@@ -364,7 +364,7 @@ export function createBill(data: {
 
   addNotification({
     title: isPaid ? 'Bill Paid' : 'New Invoice Generated',
-    message: `Invoice ${newBill.id} for ${patient.name} (${isPaid ? 'Paid: $' + totalAmount : 'Due: $' + totalAmount}).`,
+    message: `Invoice ${newBill.id} for ${patient.name} (${isPaid ? 'Paid: ₹' + totalAmount : 'Due: ₹' + totalAmount}).`,
     category: 'billing',
     targetRole: 'admin',
     linkId: newBill.id
@@ -386,7 +386,7 @@ export function updateBillPayment(billId: string, paymentMethod: import('./types
 
   addNotification({
     title: 'Payment Received',
-    message: `Payment of $${bill.totalAmount} received for ${bill.id} via ${paymentMethod}.`,
+    message: `Payment of ₹${bill.totalAmount} received for ${bill.id} via ${paymentMethod}.`,
     category: 'billing',
     targetRole: 'all',
     linkId: bill.id

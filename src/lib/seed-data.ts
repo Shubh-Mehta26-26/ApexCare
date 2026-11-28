@@ -88,7 +88,7 @@ export const INITIAL_DOCTORS: Doctor[] = [
     departmentId: 'DEP-1',
     qualification: 'MBBS, MD, DM Cardiology (AIIMS New Delhi)',
     experienceYears: 16,
-    consultationFee: 150,
+    consultationFee: 1200,
     roomNumber: 'OPD-302',
     availableDays: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
     availableHours: '09:00 AM - 02:00 PM',
@@ -103,7 +103,7 @@ export const INITIAL_DOCTORS: Doctor[] = [
     departmentId: 'DEP-2',
     qualification: 'MBBS, MS, MCh Neurosurgery (NIMHANS)',
     experienceYears: 14,
-    consultationFee: 180,
+    consultationFee: 1500,
     roomNumber: 'OPD-405',
     availableDays: ['Monday', 'Wednesday', 'Friday'],
     availableHours: '10:00 AM - 03:00 PM',
@@ -118,7 +118,7 @@ export const INITIAL_DOCTORS: Doctor[] = [
     departmentId: 'DEP-3',
     qualification: 'MBBS, MD Pediatrics, DCH (CMC Vellore)',
     experienceYears: 11,
-    consultationFee: 120,
+    consultationFee: 900,
     roomNumber: 'OPD-108',
     availableDays: ['Tuesday', 'Thursday', 'Saturday'],
     availableHours: '08:30 AM - 01:30 PM',
@@ -133,7 +133,7 @@ export const INITIAL_DOCTORS: Doctor[] = [
     departmentId: 'DEP-4',
     qualification: 'MBBS, MS Ortho, DNB (PGIMER Chandigarh)',
     experienceYears: 12,
-    consultationFee: 140,
+    consultationFee: 1000,
     roomNumber: 'OPD-215',
     availableDays: ['Monday', 'Tuesday', 'Thursday', 'Friday'],
     availableHours: '01:00 PM - 06:00 PM',
@@ -148,7 +148,7 @@ export const INITIAL_DOCTORS: Doctor[] = [
     departmentId: 'DEP-5',
     qualification: 'MBBS, MD General Medicine (KEM Hospital Mumbai)',
     experienceYears: 9,
-    consultationFee: 100,
+    consultationFee: 800,
     roomNumber: 'OPD-102',
     availableDays: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
     availableHours: '09:00 AM - 05:00 PM',
@@ -393,39 +393,39 @@ export const INITIAL_BILLS: Bill[] = [
         description: 'Specialist Consultation Fee (Dr. Amit Joshi)',
         category: 'Consultation',
         quantity: 1,
-        unitPrice: 100,
-        total: 100
+        unitPrice: 800,
+        total: 800
       },
       {
         id: 'bi-2',
         description: 'Complete Blood Count & Comprehensive Metabolic Panel',
         category: 'Lab Test',
         quantity: 1,
-        unitPrice: 65,
-        total: 65
+        unitPrice: 650,
+        total: 650
       },
       {
         id: 'bi-3',
         description: 'Digital Knee X-Ray (Bilateral Views)',
         category: 'Procedure',
         quantity: 1,
-        unitPrice: 110,
-        total: 110
+        unitPrice: 1100,
+        total: 1100
       },
       {
         id: 'bi-4',
         description: 'Hospital Pharmacy: Amlodipine 5mg & Pantoprazole 40mg',
         category: 'Medication',
         quantity: 1,
-        unitPrice: 45,
-        total: 45
+        unitPrice: 450,
+        total: 450
       }
     ],
-    subtotal: 320,
+    subtotal: 3000,
     discountPercentage: 10, // Senior citizen discount
     taxPercentage: 5,
-    totalAmount: 302.40,
-    paidAmount: 302.40,
+    totalAmount: 2835.00,
+    paidAmount: 2835.00,
     status: 'Paid',
     paymentMethod: 'Insurance',
     paymentReference: 'NIA-MED-771239-CLM-01',
@@ -443,22 +443,22 @@ export const INITIAL_BILLS: Bill[] = [
         description: 'Advanced Cardiology Consultation (Dr. Rajesh Varma)',
         category: 'Consultation',
         quantity: 1,
-        unitPrice: 150,
-        total: 150
+        unitPrice: 1200,
+        total: 1200
       },
       {
         id: 'bi-6',
         description: '12-Lead Rest Electrocardiogram (ECG)',
         category: 'Procedure',
         quantity: 1,
-        unitPrice: 85,
-        total: 85
+        unitPrice: 850,
+        total: 850
       }
     ],
-    subtotal: 235,
+    subtotal: 2050,
     discountPercentage: 0,
     taxPercentage: 5,
-    totalAmount: 246.75,
+    totalAmount: 2152.50,
     paidAmount: 0,
     status: 'Pending',
     issuedAt: '2026-11-28T10:15:00Z',
@@ -480,7 +480,7 @@ export const INITIAL_NOTIFICATIONS: HospitalNotification[] = [
   {
     id: 'notif-2',
     title: 'Invoice Generated',
-    message: 'Invoice #INV-9002 generated for Aarav Patel ($246.75) pending payment.',
+    message: 'Invoice #INV-9002 generated for Aarav Patel (₹2,152.50) pending payment.',
     category: 'billing',
     targetRole: 'admin',
     timestamp: '2026-11-28T10:15:00Z',

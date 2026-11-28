@@ -224,7 +224,7 @@ export default function BillingView({
                     </td>
 
                     <td className="py-3.5 px-4">
-                      <span className="font-black text-gray-900 text-sm block">${bill.totalAmount}</span>
+                      <span className="font-black text-gray-900 text-sm block">₹{bill.totalAmount}</span>
                       {bill.discountPercentage > 0 && (
                         <span className="text-[10px] text-emerald-600 font-semibold">{bill.discountPercentage}% Disc Applied</span>
                       )}
@@ -281,7 +281,7 @@ export default function BillingView({
               <span className="text-[10px] font-mono font-bold text-gray-400 uppercase">{payingBill.id}</span>
               <h3 className="text-lg font-bold text-gray-900 mt-1">Record Bill Settlement</h3>
               <p className="text-xs text-gray-500 mt-0.5">
-                Collecting <strong className="text-gray-900 text-base">${payingBill.totalAmount}</strong> from {payingBill.patientName}.
+                Collecting <strong className="text-gray-900 text-base">₹{payingBill.totalAmount}</strong> from {payingBill.patientName}.
               </p>
             </div>
 
@@ -403,8 +403,8 @@ export default function BillingView({
                         <td className="py-2.5 px-3 font-semibold text-gray-900">{it.description}</td>
                         <td className="py-2.5 px-3 text-gray-500">{it.category}</td>
                         <td className="py-2.5 px-3 text-center">{it.quantity}</td>
-                        <td className="py-2.5 px-3 text-right">${it.unitPrice}</td>
-                        <td className="py-2.5 px-3 text-right font-bold text-gray-900">${it.total}</td>
+                        <td className="py-2.5 px-3 text-right">₹{it.unitPrice}</td>
+                        <td className="py-2.5 px-3 text-right font-bold text-gray-900">₹{it.total}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -416,30 +416,30 @@ export default function BillingView({
                 <div className="w-64 space-y-1.5 text-xs">
                   <div className="flex justify-between text-gray-600">
                     <span>Subtotal:</span>
-                    <span className="font-bold text-gray-900">${viewingBill.subtotal}</span>
+                    <span className="font-bold text-gray-900">₹{viewingBill.subtotal}</span>
                   </div>
                   {viewingBill.discountPercentage > 0 && (
                     <div className="flex justify-between text-emerald-600">
                       <span>Discount ({viewingBill.discountPercentage}%):</span>
-                      <span>-${(viewingBill.subtotal * (viewingBill.discountPercentage / 100)).toFixed(2)}</span>
+                      <span>-₹{(viewingBill.subtotal * (viewingBill.discountPercentage / 100)).toFixed(2)}</span>
                     </div>
                   )}
                   <div className="flex justify-between text-gray-600">
                     <span>Applicable Tax ({viewingBill.taxPercentage}%):</span>
-                    <span>+${(viewingBill.subtotal * (viewingBill.taxPercentage / 100)).toFixed(2)}</span>
+                    <span>+₹{(viewingBill.subtotal * (viewingBill.taxPercentage / 100)).toFixed(2)}</span>
                   </div>
                   <div className="pt-2 border-t-2 border-gray-800 flex justify-between text-sm font-black text-gray-900">
                     <span>Grand Total:</span>
-                    <span className="text-emerald-700">${viewingBill.totalAmount}</span>
+                    <span className="text-emerald-700">₹{viewingBill.totalAmount}</span>
                   </div>
                   <div className="flex justify-between text-xs font-bold text-gray-700">
                     <span>Amount Paid:</span>
-                    <span>${viewingBill.paidAmount}</span>
+                    <span>₹{viewingBill.paidAmount}</span>
                   </div>
                   {viewingBill.totalAmount - viewingBill.paidAmount > 0 && (
                     <div className="flex justify-between text-xs font-bold text-rose-600">
                       <span>Balance Outstanding:</span>
-                      <span>${(viewingBill.totalAmount - viewingBill.paidAmount).toFixed(2)}</span>
+                      <span>₹{(viewingBill.totalAmount - viewingBill.paidAmount).toFixed(2)}</span>
                     </div>
                   )}
                 </div>
@@ -547,7 +547,7 @@ export default function BillingView({
                       <input
                         type="number"
                         min={0}
-                        placeholder="$ Price"
+                        placeholder="₹ Price"
                         value={it.unitPrice}
                         onChange={(e) => handleItemChange(idx, 'unitPrice', Number(e.target.value))}
                         className="w-full px-2.5 py-1.5 text-xs rounded-lg border border-gray-300 bg-white text-right font-bold"
@@ -595,7 +595,7 @@ export default function BillingView({
               {/* Total Summary */}
               <div className="p-3 bg-gray-100 rounded-xl flex items-center justify-between text-xs">
                 <span className="font-bold text-gray-700">Estimated Total Due:</span>
-                <span className="text-base font-black text-emerald-700">${estimatedTotal}</span>
+                <span className="text-base font-black text-emerald-700">₹{estimatedTotal}</span>
               </div>
 
               {/* Instant Payment Option */}
